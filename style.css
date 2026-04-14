@@ -1,0 +1,36 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: #98bbda;
+    background-color:;
+}
+
+h1 {
+    color: #0e1215;
+}
+
+p {
+    font-size: 18px;
+    color: #161616;
+}
+
+img {
+    margin-top: 20px;
+    border-radius: 10px;
+    height: 300px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #131414;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #171d21;
+}
+.function showMessage() {
+    alert("Hello Vikki! You clicked the button 🚀");}
